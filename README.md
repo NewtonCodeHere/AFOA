@@ -31,24 +31,24 @@ actionable feedback to researchers before final submission.
 5. **Web Interface** – Displays results through a Flask-based UI  
 
 ---
+## 📂 Project Structure
 
-## 📁 Project Structure
-
+```text
 AFOA/
-├── data/               # Stores scraped Excel files and AI-generated JSON results
-├── documents/          # Temporary storage for uploaded PDF/Docx files
-├── screenshots/        # UI/UX preview images for the documentation
-├── src/                # Core Python logic (Extraction & AI Validation)
+├── data/                    # Scraped Excel files & AI-generated JSON results
+├── documents/               # Temporary storage for uploaded PDF/Docx files
+├── screenshots/             # UI/UX preview images for documentation
+├── src/                     # Core Python logic (Extraction & AI Validation)
 │   ├── extract_proposal.py
 │   ├── extract_requirements.py
 │   └── compare_and_validate.py
-├── web/                # Flask Application (Routes, Templates, and Static files)
-│   ├── app.py
-│   ├── static/         # CSS and Stylesheets
-│   └── templates/      # HTML Pages (index, upload, result)
-├── requirements.txt    # Project dependencies
-└── README.md           # Project documentation
-
+├── web/                     # Flask Application
+│   ├── app.py               # Main Flask routes
+│   ├── static/              # CSS and styling files
+│   └── templates/           # HTML Pages (index, upload, result)
+├── .gitignore               # Files to exclude from Git
+├── requirements.txt         # Project dependencies
+└── README.md                # Project documentation
 ---
 
 ## ⚙️ Technology Stack
