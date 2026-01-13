@@ -35,14 +35,19 @@ actionable feedback to researchers before final submission.
 ## 📁 Project Structure
 
 AFOA/
-├── src/ # Core extraction and validation scripts
-├── web/ # Flask web application
-├── data/ # Extracted JSON & Excel outputs
-├── documents/ # Sample proposal & requirement files
-├── screenshots/ # Application UI snapshots
-├── report/ # Final project report (PDF)
-└── README.md
-
+├── data/               # Stores scraped Excel files and AI-generated JSON results
+├── documents/          # Temporary storage for uploaded PDF/Docx files
+├── screenshots/        # UI/UX preview images for the documentation
+├── src/                # Core Python logic (Extraction & AI Validation)
+│   ├── extract_proposal.py
+│   ├── extract_requirements.py
+│   └── compare_and_validate.py
+├── web/                # Flask Application (Routes, Templates, and Static files)
+│   ├── app.py
+│   ├── static/         # CSS and Stylesheets
+│   └── templates/      # HTML Pages (index, upload, result)
+├── requirements.txt    # Project dependencies
+└── README.md           # Project documentation
 
 ---
 
@@ -58,7 +63,25 @@ AFOA/
 - **Output Formats**: JSON, Excel  
 
 ---
+Key Features
 
+Automated Web Scraping: Periodically crawls funding portals to identify new announcements.
+
+
+
+Intelligent Extraction: Uses LLaMA 3.1 to parse unstructured PDF/DOCX documents into structured machine-readable formats.
+
+
+
+Semantic Validation: Compares proposal content with CFP requirements using LLM reasoning rather than simple keyword matching.
+
+
+
+Compliance Reporting: Generates a detailed report with an overall compliance score and context-aware feedback for improvement.
+
+
+
+Privacy-Focused: Prioritizes data security by performing all processing locally via Ollama, eliminating dependence on cloud APIs.
 ## 🛠️ Installation
 
 ```bash
@@ -113,12 +136,3 @@ This project is developed for academic and research purposes.
 
 
 ---
-
-If you want, I can also:
-- Generate `requirements.txt`
-- Create `.gitignore`
-- Optimize README for **recruiters / open-source**
-- Add **badges (Python, Flask, AI, LLM)**
-
-Just say the word 🔥
-
