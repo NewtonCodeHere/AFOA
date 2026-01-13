@@ -1,0 +1,28 @@
+{
+  "Eligibility": [
+    "Faculty members from recognized Indian institutions"
+  ],
+  "Proposal Objectives": [
+    "Develop an AI-based system to automate funding opportunity discovery and proposal validation"
+  ],
+  "Proposed Deliverables": [
+    "Web-based funding aggregator",
+    "AI-driven proposal validation engine",
+    "Compliance report generation"
+  ],
+  "Timeline / Duration": [
+    "12 months"
+  ],
+  "Budget / Funding Requirements": [
+    "Software development",
+    "Computational infrastructure"
+  ],
+  "Team Details": [
+    "Principal Investigator",
+    "Two student researchers"
+  ],
+  "Expected Impact or Outcomes": [
+    "Reduced proposal rejection due to non-compliance",
+    "Improved research submission quality"
+  ]
+}

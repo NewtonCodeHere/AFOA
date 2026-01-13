@@ -1,0 +1,24 @@
+flask
+requests
+beautifulsoup4
+pandas
+openpyxl
+python-docx
+PyMuPDF
+langchain
+ollama
+regex
+
+Why each package is needed
+| Package        | Used for                  |
+| -------------- | ------------------------- |
+| flask          | Web interface             |
+| requests       | Website scraping          |
+| beautifulsoup4 | HTML parsing              |
+| pandas         | Excel & data handling     |
+| openpyxl       | Writing `.xlsx` files     |
+| python-docx    | Reading DOCX files        |
+| PyMuPDF        | Reading PDF files         |
+| langchain      | NLP / LLM integration     |
+| ollama         | Local LLaMA 3.1 inference |
+| regex          | Requirement extraction    |

@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated data files
+data/*.json
+data/*.xlsx
+
+# Uploaded documents
+documents/*.pdf
+documents/*.docx
+
+# Flask cache
+instance/
+.webassets-cache
+
+# Ollama model cache (local)
+.ollama/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets (if added later)
+.env

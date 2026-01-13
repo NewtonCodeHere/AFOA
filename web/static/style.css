@@ -1,0 +1,27 @@
+/* Custom styling for AFOA Web Interface */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background-color: #004085;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #002752;
+}
+
+h1, h2 {
+    color: #2c3e50;
+    font-weight: 700;
+}
